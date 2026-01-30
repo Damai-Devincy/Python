@@ -51,3 +51,4 @@ We are on [Discord](https://the-algorithms.com/discord) and [Gitter](https://git
 
 See our [directory](DIRECTORY.md) for easier navigation and a better overview of the project.
 Contribution test: Devincy
+Contribution test: Devincy
